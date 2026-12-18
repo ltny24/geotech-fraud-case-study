@@ -15,4 +15,5 @@ Thumbs.db
 
 # Assignment source document and raw exports
 *.pdf
+!reports/GeoTech-case-study.pdf
 data/raw/
