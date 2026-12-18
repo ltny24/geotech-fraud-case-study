@@ -1,0 +1,5 @@
+# Optional notebook dependencies
+pandas>=2.0,<4
+Jinja2>=3.1
+jupyterlab>=4,<5
+ipykernel>=6
