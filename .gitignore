@@ -2,23 +2,17 @@
 .venv/
 venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
 
-# VS Code
+# Editor / OS
 .vscode/
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Environment variables
-.env
-
-# Assignment documents
-*.pdf
-
-# Raw data
-data/raw/
-
-# System files
 .DS_Store
 Thumbs.db
+
+# Secrets and local-only files
+.env
+
+# Assignment source document and raw exports
+*.pdf
+data/raw/
