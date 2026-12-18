@@ -1,6 +1,7 @@
 import unittest
 
-from src.fraud_case_study import add_travel_metrics, validate_transaction
+from src.data_quality import validate_transaction
+from src.fraud_investigation import add_travel_metrics
 
 
 class DataQualityTests(unittest.TestCase):
