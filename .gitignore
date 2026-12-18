@@ -1,0 +1,24 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Assignment documents
+*.pdf
+
+# Raw data
+data/raw/
+
+# System files
+.DS_Store
+Thumbs.db
